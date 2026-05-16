@@ -6,10 +6,17 @@ using System.Threading.Tasks;
 
 namespace TestGitApp
 {
+    /// <summary>
+    /// Класс для отображения информации о Hardware пользователя, 
+    /// при использовании вызываем метод Information,
+    /// так же будут введены кастомные улучшения
+    /// </summary>
     internal class IformationConsole
     {
+        ConsoleColor consoleColor = new ConsoleColor();
         public async void Iformation() 
         {
+            consoleColor = ConsoleColor.DarkMagenta;
             Thread threadPrintWindowTitle = new Thread(Print);
             Thread threadConsole = new Thread(() =>
             {
@@ -68,6 +75,8 @@ namespace TestGitApp
 
             threadPrintWindowTitle.Start();
             threadConsole.Start();
+
+            consoleColor = ConsoleColor.Black;
         }
     }
 }
