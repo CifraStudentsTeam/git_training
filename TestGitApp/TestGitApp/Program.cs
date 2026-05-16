@@ -1,4 +1,6 @@
-﻿namespace TestGitApp
+﻿using Microsoft.VisualBasic;
+
+namespace TestGitApp
 {
     internal class Program
     {
